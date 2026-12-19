@@ -1,7 +1,14 @@
 {
-    "pack": {
-        "description": "MCForever - Custom Models",
-        "min_format": 75,
-        "max_format": 97.1
-    }
+  "pack": {
+    "min_format": [
+      65,
+      0
+    ],
+    "max_format": [
+      999,
+      0
+    ],
+    "description": "MCForever - Custom Models)"
+  }
 }
+
