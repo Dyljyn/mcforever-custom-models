@@ -26,6 +26,7 @@
 
 - `mcf:trophy-anniversary-3`
 - `mcf:trophy-2026-october`
+- `mcf:trophy-2026-december`
 
 ## Honey Bottle
 

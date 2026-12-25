@@ -17,6 +17,13 @@
           "type": "model",
           "model": "item/gold_ingot/2026-october"
         }
+      },
+      {
+        "when": "mcf:trophy-2026-december",
+        "model": {
+          "type": "model",
+          "model": "item/gold_ingot/2026-december"
+        }
       }
     ],
     "fallback": {
